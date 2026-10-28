@@ -1,3 +1,4 @@
+
 # Biblio 2030
 
 _Gebaseerd op het [Universiteitsbibliotheek Gent Transitieplan](https://lib.ugent.be/nl/info/ub2030/) (gecondenseerde versie)._
@@ -50,7 +51,9 @@ Ingestie is afhankelijk van externe bronnen.
 - Onafhankelijk op de laag van opslag, identifiers en curatie.
 - Pragmatisch afhankelijk, van kwaliteit en prijs, op de laag van data-ingestion van:
   - open bronnen zoals OpenAlex/Crossref/DataCite/OpenAire
+    <!-- Barcelona Declaration on Open Research Information: ondertekenen? Afweging met commerciële databanken. -->
   - commerciële bronnen zoals WoS
+    <!-- Nog verder gaan: als universiteit onafhankelijk worden van WoS, en niet meer valideren tegen één "preferred" bron. -->
 
 👉 Strategische infrastructuur voor onafhankelijkheid.
 
@@ -63,6 +66,7 @@ _*Wanneer de kwaliteit van externe bronnen daalt of commerciële partijen zoals 
 
 Biblio moet niet de plek zijn waar het werk begint,
 het is de plek waar data samenkomt.
+<!-- Levende publicaties: records niet locken en niet "hard" classificeren, om psychologische drempels te verlagen. -->
 
 ### Productrichting:
 - **Pull van**: uitgevers, ORCID, interne systemen zoals GISMO.
@@ -71,12 +75,15 @@ het is de plek waar data samenkomt.
 ### Gevolgen voor het proces:
 
 - **Niet alle output zal eerst nog door onderzoekers bevestigd moeten worden**, wanneer wij beslissen dat bepaalde bronnen de juiste vertrouwensscore bereiken (vb. Plato krijgt een hoge score).
+  <!-- Nuance: zo halen we verantwoordelijkheid weg bij de onderzoeker. Vb. VABB-records die wij invoeren, laat de onderzoeker soms weghalen omdat ze niet in de juiste categorie zitten. Af te wegen: hoe vaak gebeurt dit versus wat brengt het op? -->
 
 - **Niet alle verrijkingen moeten op hetzelfde moment gebeuren**, vb.
+  <!-- Policy-vereisten komen aan bod tijdens de deposit, bijkomstige zaken op een ander moment. -->
   - De onderzoeker voegt iets toe tijdens de deposit, systeem vult automatisch aan en stelt dingen voor ter bevestiging
   - Curator / reviewer voegt iets toe of bevestigt voorstellen tijdens het curatieproces
   - Systeem voegt toe tijdens beschikbaar maken voor externe partijen
   - Tijdens rapportering / bibliometrie worden nog datapunten toegevoegd door systeem en administratie voor relevante instanties.
+    <!-- Snapshots transparant maken op het moment van rapportering. -->
 
 ## 2. Inhoudelijke redactionele curatie van automatisch gegenereerde en geïmporteerde data
 
@@ -85,6 +92,7 @@ het is de plek waar data samenkomt.
 
 ### Gevolgen voor het proces:
 - Metadata zal steeds vaker via **machines worden geïmporteerd en gegenereerd**.*
+  <!-- Records blijven informatie krijgen van geconnecteerde bronnen. Wanneer stoppen we met updaten? -->
 - Mensen blijven een essentieel onderdeel van het proces “**Human in the loop**”.
 - Mensen verschuiven naar **inhoudelijke, kwalitatieve redactie**: curatie, revisie, correctie en verrijking.**
 - **Auteurs blijven eigenaar van de metadata** waar zij zeggenschap over hebben: hoe die inhoud er uit ziet, en hoe die gedeeld wordt.
@@ -125,6 +133,8 @@ het is de plek waar data samenkomt.
 - In de basis een "non-blocking" indienproces.
 - Versiebeheer van metadata op veldniveau.
 - Heldere statussen
+  <!-- Vb. concept / opgenomen / ter beoordeling / gevalideerd / ... -->
+  <!-- Statussen in taal die duidelijk maakt dat hier mensen naar kijken. -->
 
 👉 We hebben behoefte aan statussen en transparantie in aanpassingen.
 
@@ -141,8 +151,10 @@ _Onze datakwaliteit moet gegarandeerd zijn voor rapportages aan externe partners
 
 ### Implicatie voor het proces
 - **Onderzoekers** worden zo snel mogelijk begeleid naar **deposit, met zo open en herbruikbaar mogelijke publicatie**.
+  <!-- Onderzoekers wachten te lang met deposit, omdat ze anders geen A1 krijgen. -->
 - Bibliotheekmedewerkers (& interface)
   - worden kennisexperts die bewustzijn verspreiden over **Open Access** (visibiliteit) en **hergebruik** (licenties).
+    <!-- Training nodig voor begeleiding rond Open Access en licenties. -->
   - cureren in kader van kwaliteit (bibliotheek) en gefinancierd onderzoek (bibliometrie, rapportering)
   - Ontzorging
 
@@ -230,3 +242,10 @@ Dit moet vertaald worden naar functies waar de gebruiker direct wat aan heeft.
   - Ons publiek verwacht informatie anders te kunnen consumeren, via Ai, minder via zoekmachines.
 
 vb. Een feature zoals een markeerstift wordt minder relevant, automatisch gemarkeerde geïmporteerde data wel. Alleen zo kunnen we een verschil maken voor onze onderzoekers en onze collega’s.
+
+<!-- TBD: hoe impact kwalificeren – open / reproduceerbaarheid / citaties / mentions / valorisatie. -->
+
+<!-- Mogelijke trade-offs uit een oudere draft:
+4. Van ondersteuning naar automatisering. We moeten zorgen dat mensen aan boord komen en blijven. Daarom zetten we nu in op "support" in plaats van automatisering. Maar het doel is automatisering. De verschuiving: ondersteuning → automatisering (ondersteuning uiteindelijk alleen voor randgevallen).
+5. Infrastructuur IS het product. Infrastructuur is geen backend, het is het product: ingestkwaliteit, ontdubbeling, koppeling, snelheid (latency). Dit moet vertaald worden naar functies waar de gebruiker direct wat aan heeft.
+-->
